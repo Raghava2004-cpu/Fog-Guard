@@ -1,0 +1,13 @@
+FogGuard | Four minutes to spare?
+
+A student heading home through Delhi has four minutes left after a late train and a platform change. Is that enough in winter fog?
+
+FogGuard compares two train legs and later departures using 10,000 simulations. In the example, the timetable suggests she can connect, yet 6,612 trials miss the train. The app shows the first departure time meeting an 85% catch target and compares the earliest and cheapest eligible options.
+
+The critical moment is a lost signal. A 45-minute-old delay report widens the range of outcomes. Even if a connection looks promising, FogGuard pauses recommendations until a fresher update is entered.
+
+AWS Cedar runs locally in WebAssembly. Its policy evaluates report age, simulated misses and available capacity before React displays a recommendation. A logistics mode applies the same policy to a batch of parcels that must fit on one truck.
+
+Built with React, TypeScript and AWS Cedar. Timetables, fares and model assumptions are illustrative. Optional Open-Meteo visibility is available for selected cities. This is a scenario simulator without live railway predictions.
+
+AI disclosure: OpenAI ChatGPT/Codex assisted substantially with design, implementation, testing, documentation and demo creation. The video uses Piper synthetic narration.

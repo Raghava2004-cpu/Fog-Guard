@@ -1,0 +1,21 @@
+{
+  "name": "fogguard",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node check.mjs",
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@cedar-policy/cedar-wasm": "^4.16.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2"
+  }
+}
